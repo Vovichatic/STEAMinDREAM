@@ -1,0 +1,311 @@
+{
+  "stage": "holdout",
+  "config": {
+    "hashes": {
+      "Gamma": "aa1c48cba0b02f8c1583406c2396554774e79ade8c30f5f3cd73baebccff406e",
+      "Neutron": "71cff4bfacc5651e99ac22e2e062360a3f41bb7d8d13e81d18bcc7c67d6bd49d"
+    },
+    "holdout": [
+      "block08",
+      "block09"
+    ],
+    "seed": 42,
+    "folds": 4,
+    "epochs": 15,
+    "low_max": null,
+    "light_unit": "ADC-sample (prefix positive charge)",
+    "noise_floor": 0.024414,
+    "threads": 4,
+    "device": "auto",
+    "tail_target": 64,
+    "pretrigger": 20,
+    "peak_search": 48,
+    "pre": 12,
+    "post": 128,
+    "polarity": 1
+  },
+  "labelled": true,
+  "group_kind": "index blocks, one export",
+  "coverage": {
+    "block00": {
+      "total": 440,
+      "usable": 440
+    },
+    "block01": {
+      "total": 440,
+      "usable": 440
+    },
+    "block02": {
+      "total": 440,
+      "usable": 440
+    },
+    "block03": {
+      "total": 438,
+      "usable": 438
+    },
+    "block04": {
+      "total": 440,
+      "usable": 440
+    },
+    "block05": {
+      "total": 440,
+      "usable": 440
+    },
+    "block06": {
+      "total": 438,
+      "usable": 438
+    },
+    "block07": {
+      "total": 440,
+      "usable": 440
+    },
+    "block08": {
+      "total": 440,
+      "usable": 440
+    },
+    "block09": {
+      "total": 438,
+      "usable": 438
+    }
+  },
+  "candidate_results": {
+    "cc10": [
+      {
+        "fold": 0,
+        "groups": [
+          "block08"
+        ],
+        "low_max": 769.854736328125,
+        "all": {
+          "n": 440,
+          "n_neutron": 220,
+          "auc": 0.994896694214876,
+          "ap": 0.9954367459000385,
+          "fpr_at_tpr95": 0.022727272727272728
+        },
+        "low": {
+          "n": 137,
+          "n_neutron": 59,
+          "auc": 0.978922207735767,
+          "ap": 0.9765284738046403,
+          "fpr_at_tpr95": 0.11538461538461539
+        },
+        "seconds": 0.012
+      },
+      {
+        "fold": 1,
+        "groups": [
+          "block09"
+        ],
+        "low_max": 769.854736328125,
+        "all": {
+          "n": 438,
+          "n_neutron": 219,
+          "auc": 0.988949354684014,
+          "ap": 0.9920791520853811,
+          "fpr_at_tpr95": 0.0410958904109589
+        },
+        "low": {
+          "n": 105,
+          "n_neutron": 40,
+          "auc": 0.97,
+          "ap": 0.9653503120377648,
+          "fpr_at_tpr95": 0.2
+        },
+        "seconds": 0.005
+      }
+    ],
+    "energy": [
+      {
+        "fold": 0,
+        "groups": [
+          "block08"
+        ],
+        "low_max": 769.854736328125,
+        "all": {
+          "n": 440,
+          "n_neutron": 220,
+          "auc": 0.597293388429752,
+          "ap": 0.5687738271350372,
+          "fpr_at_tpr95": 0.8772727272727273
+        },
+        "low": {
+          "n": 137,
+          "n_neutron": 59,
+          "auc": 0.6549326379834854,
+          "ap": 0.5732208636734344,
+          "fpr_at_tpr95": 0.9358974358974359
+        },
+        "seconds": 0.004
+      },
+      {
+        "fold": 1,
+        "groups": [
+          "block09"
+        ],
+        "low_max": 769.854736328125,
+        "all": {
+          "n": 438,
+          "n_neutron": 219,
+          "auc": 0.5956714830800025,
+          "ap": 0.5597705355102411,
+          "fpr_at_tpr95": 0.8904109589041096
+        },
+        "low": {
+          "n": 105,
+          "n_neutron": 40,
+          "auc": 0.6111538461538462,
+          "ap": 0.4798519509374649,
+          "fpr_at_tpr95": 0.9384615384615385
+        },
+        "seconds": 0.004
+      }
+    ],
+    "logistic:noise": [
+      {
+        "fold": 0,
+        "groups": [
+          "block08"
+        ],
+        "low_max": 769.854736328125,
+        "all": {
+          "n": 440,
+          "n_neutron": 220,
+          "auc": 0.46961776859504134,
+          "ap": 0.4987706218450113,
+          "fpr_at_tpr95": 0.95
+        },
+        "low": {
+          "n": 137,
+          "n_neutron": 59,
+          "auc": 0.5052151238591917,
+          "ap": 0.4566444101012294,
+          "fpr_at_tpr95": 0.9871794871794872
+        },
+        "seconds": 0.011
+      },
+      {
+        "fold": 1,
+        "groups": [
+          "block09"
+        ],
+        "low_max": 769.854736328125,
+        "all": {
+          "n": 438,
+          "n_neutron": 219,
+          "auc": 0.5387085340172223,
+          "ap": 0.5419991775077713,
+          "fpr_at_tpr95": 0.91324200913242
+        },
+        "low": {
+          "n": 105,
+          "n_neutron": 40,
+          "auc": 0.6846153846153846,
+          "ap": 0.5480162772752379,
+          "fpr_at_tpr95": 0.7384615384615385
+        },
+        "seconds": 0.01
+      }
+    ],
+    "cc24": [
+      {
+        "fold": 0,
+        "groups": [
+          "block08"
+        ],
+        "low_max": 769.854736328125,
+        "all": {
+          "n": 440,
+          "n_neutron": 220,
+          "auc": 0.9965082644628099,
+          "ap": 0.9965066621239046,
+          "fpr_at_tpr95": 0.031818181818181815
+        },
+        "low": {
+          "n": 137,
+          "n_neutron": 59,
+          "auc": 0.9867448935245546,
+          "ap": 0.9819990462248704,
+          "fpr_at_tpr95": 0.07692307692307693
+        },
+        "seconds": 0.004
+      },
+      {
+        "fold": 1,
+        "groups": [
+          "block09"
+        ],
+        "low_max": 769.854736328125,
+        "all": {
+          "n": 438,
+          "n_neutron": 219,
+          "auc": 0.9932028106169596,
+          "ap": 0.9955052721553808,
+          "fpr_at_tpr95": 0.0182648401826484
+        },
+        "low": {
+          "n": 105,
+          "n_neutron": 40,
+          "auc": 0.995,
+          "ap": 0.992093717685823,
+          "fpr_at_tpr95": 0.03076923076923077
+        },
+        "seconds": 0.004
+      }
+    ],
+    "cat6:shape_fft": [
+      {
+        "fold": 0,
+        "groups": [
+          "block08"
+        ],
+        "low_max": 769.854736328125,
+        "all": {
+          "n": 440,
+          "n_neutron": 220,
+          "auc": 0.9982644628099174,
+          "ap": 0.9982718367754561,
+          "fpr_at_tpr95": 0.00909090909090909
+        },
+        "low": {
+          "n": 137,
+          "n_neutron": 59,
+          "auc": 0.989787049109083,
+          "ap": 0.9861344020858257,
+          "fpr_at_tpr95": 0.0641025641025641
+        },
+        "seconds": 31.222
+      },
+      {
+        "fold": 1,
+        "groups": [
+          "block09"
+        ],
+        "low_max": 769.854736328125,
+        "all": {
+          "n": 438,
+          "n_neutron": 219,
+          "auc": 0.998811534371677,
+          "ap": 0.9988873359802709,
+          "fpr_at_tpr95": 0.0045662100456621
+        },
+        "low": {
+          "n": 105,
+          "n_neutron": 40,
+          "auc": 0.9980769230769231,
+          "ap": 0.9969489859733762,
+          "fpr_at_tpr95": 0.015384615384615385
+        },
+        "seconds": 30.988
+      }
+    ]
+  },
+  "eligible_candidates": {
+    "cc10": 0.1576923076923077,
+    "energy": 0.9371794871794872,
+    "logistic:noise": 0.8628205128205129,
+    "cc24": 0.05384615384615385,
+    "cat6:shape_fft": 0.03974358974358974
+  },
+  "suggested_candidate": null
+}

@@ -1,0 +1,218 @@
+{
+  "config": {
+    "data_sha256": "f8531d019fc343ad9a930478c895b1c7063cd466bd898fb3b71f3d2c5270f562",
+    "seed": 42,
+    "epochs": 28,
+    "iterations": 850,
+    "cat_device": "CPU",
+    "threads": 5
+  },
+  "stage": "screen",
+  "models": {
+    "blend:pool": {
+      "metrics": {
+        "ne213a": {
+          "low_cut": 1111.9248962402344,
+          "units": "ADC-sample integral",
+          "all": {
+            "n": 2929,
+            "neutrons": 1926,
+            "gammas": 1003,
+            "auc": 0.9699929287940953,
+            "ap": 0.9721714730836636,
+            "fpr95": 0.06779661016949153
+          },
+          "low": {
+            "n": 725,
+            "neutrons": 309,
+            "gammas": 416,
+            "auc": 0.96989357729649,
+            "ap": 0.9548712578019968,
+            "fpr95": 0.17067307692307693
+          },
+          "lowest10": {
+            "n": 285,
+            "neutrons": 88,
+            "gammas": 197,
+            "auc": 0.9463544070143055,
+            "ap": 0.8907511963803221,
+            "fpr95": 0.30456852791878175
+          }
+        },
+        "maedgen": {
+          "low_cut": 784.112548828125,
+          "units": "ADC-sample integral",
+          "all": {
+            "n": 880,
+            "neutrons": 440,
+            "gammas": 440,
+            "auc": 0.998150826446281,
+            "ap": 0.9981273101061854,
+            "fpr95": 0.006818181818181818
+          },
+          "low": {
+            "n": 242,
+            "neutrons": 94,
+            "gammas": 148,
+            "auc": 0.99252443933295,
+            "ap": 0.9886419890645487,
+            "fpr95": 0.033783783783783786
+          },
+          "lowest10": {
+            "n": 86,
+            "neutrons": 16,
+            "gammas": 70,
+            "auc": 0.9803571428571428,
+            "ap": 0.9349819862155389,
+            "fpr95": 0.17142857142857143
+          }
+        },
+        "clyc": {
+          "low_cut": 780.1286547866818,
+          "units": "keVee",
+          "all": {
+            "n": 5434,
+            "neutrons": 3955,
+            "gammas": 1479,
+            "auc": 0.9989366512549481,
+            "ap": 0.9995621638280849,
+            "fpr95": 0.000676132521974307
+          },
+          "low": {
+            "n": 1323,
+            "neutrons": 7,
+            "gammas": 1316,
+            "auc": 0.8042770299609205,
+            "ap": 0.02148928140155331,
+            "fpr95": 0.4642857142857143
+          },
+          "lowest10": {
+            "n": 499,
+            "neutrons": 0,
+            "gammas": 499
+          }
+        }
+      },
+      "seconds": 195.8,
+      "selection_objective": 0.08924422348151162,
+      "details": {
+        "components": [
+          "pool:lgb35:shape_fft",
+          "pool:lgb23:matched",
+          "pool:lgb15:compact"
+        ]
+      },
+      "fit_config": {
+        "data_sha256": "f8531d019fc343ad9a930478c895b1c7063cd466bd898fb3b71f3d2c5270f562",
+        "seed": 42,
+        "epochs": 28,
+        "iterations": 850,
+        "cat_device": "CPU",
+        "threads": 5
+      }
+    },
+    "blend:weak": {
+      "metrics": {
+        "ne213a": {
+          "low_cut": 1111.9248962402344,
+          "units": "ADC-sample integral",
+          "all": {
+            "n": 2929,
+            "neutrons": 1926,
+            "gammas": 1003,
+            "auc": 0.9675894435074838,
+            "ap": 0.9693027274886183,
+            "fpr95": 0.06779661016949153
+          },
+          "low": {
+            "n": 725,
+            "neutrons": 309,
+            "gammas": 416,
+            "auc": 0.9683610281304456,
+            "ap": 0.9567937314436945,
+            "fpr95": 0.15865384615384615
+          },
+          "lowest10": {
+            "n": 285,
+            "neutrons": 88,
+            "gammas": 197,
+            "auc": 0.9430087678818644,
+            "ap": 0.9000341339911272,
+            "fpr95": 0.27918781725888325
+          }
+        },
+        "maedgen": {
+          "low_cut": 784.112548828125,
+          "units": "ADC-sample integral",
+          "all": {
+            "n": 880,
+            "neutrons": 440,
+            "gammas": 440,
+            "auc": 0.9983264462809918,
+            "ap": 0.9983274592930085,
+            "fpr95": 0.006818181818181818
+          },
+          "low": {
+            "n": 242,
+            "neutrons": 94,
+            "gammas": 148,
+            "auc": 0.9926682001150087,
+            "ap": 0.9891480430327857,
+            "fpr95": 0.033783783783783786
+          },
+          "lowest10": {
+            "n": 86,
+            "neutrons": 16,
+            "gammas": 70,
+            "auc": 0.9749999999999999,
+            "ap": 0.8993830821955822,
+            "fpr95": 0.17142857142857143
+          }
+        },
+        "clyc": {
+          "low_cut": 780.1286547866818,
+          "units": "keVee",
+          "all": {
+            "n": 5434,
+            "neutrons": 3955,
+            "gammas": 1479,
+            "auc": 0.9991111977290152,
+            "ap": 0.9996586181402496,
+            "fpr95": 0.000676132521974307
+          },
+          "low": {
+            "n": 1323,
+            "neutrons": 7,
+            "gammas": 1316,
+            "auc": 0.8449848024316108,
+            "ap": 0.022381574372835895,
+            "fpr95": 0.28495440729483285
+          },
+          "lowest10": {
+            "n": 499,
+            "neutrons": 0,
+            "gammas": 499
+          }
+        }
+      },
+      "seconds": 39.69,
+      "selection_objective": 0.0844365311738193,
+      "details": {
+        "components": [
+          "weak:lgb35:shape_fft",
+          "weak:lgb23:matched",
+          "weak:lgb15:compact"
+        ]
+      },
+      "fit_config": {
+        "data_sha256": "f8531d019fc343ad9a930478c895b1c7063cd466bd898fb3b71f3d2c5270f562",
+        "seed": 42,
+        "epochs": 28,
+        "iterations": 850,
+        "cat_device": "CPU",
+        "threads": 5
+      }
+    }
+  },
+  "finished": true
+}

@@ -1,0 +1,63 @@
+{
+  "source": "Неделя 8_НС_Нейтроны_Данные для семинара.csv",
+  "description": "labels provided in teaching dataset; physical provenance unverified",
+  "split": {
+    "train": 900,
+    "validation": 300,
+    "test": 300,
+    "unique_waveforms": 1388
+  },
+  "energy_proxy": "max amplitude after subtracting median of first 50 samples; not calibrated energy",
+  "low_threshold_train_q25": 107.02903360267366,
+  "selected_model": "logistic",
+  "features": "wave",
+  "test_metrics": {
+    "n": 300,
+    "n_low": 76,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "balanced_accuracy": 1.0,
+    "low_accuracy": 1.0,
+    "low_macro_f1": 1.0,
+    "low_balanced_accuracy": 1.0
+  },
+  "confusion_matrix_labels": [
+    1,
+    2,
+    3
+  ],
+  "test_confusion": [
+    [
+      100,
+      0,
+      0
+    ],
+    [
+      0,
+      100,
+      0
+    ],
+    [
+      0,
+      0,
+      100
+    ]
+  ],
+  "test_low_confusion": [
+    [
+      29,
+      0,
+      0
+    ],
+    [
+      0,
+      19,
+      0
+    ],
+    [
+      0,
+      0,
+      28
+    ]
+  ]
+}

@@ -1,0 +1,1111 @@
+source,feature_index,block,ks_vs_test
+course,0,shape,0.042652175
+course,1,shape,0.09986377
+course,2,shape,0.13573623
+course,3,shape,0.01823768
+course,4,shape,0.00868696
+course,5,shape,0.033463776
+course,6,shape,0.0766058
+course,7,shape,0.124489844
+course,8,shape,0.030501425
+course,9,shape,0.044089854
+course,10,shape,0.05355656
+course,11,shape,0.068739116
+course,12,shape,0.0769884
+course,13,shape,0.09493619
+course,14,shape,0.12413627
+course,15,shape,0.060205817
+course,16,shape,0.0337826
+course,17,shape,0.037660867
+course,18,shape,0.04609567
+course,19,shape,0.048895657
+course,20,shape,0.04171014
+course,21,shape,0.11769277
+course,22,shape,0.06754783
+course,23,shape,0.030637622
+course,24,shape,0.051246405
+course,25,shape,0.08735943
+course,26,shape,0.098571
+course,27,shape,0.23333621
+course,28,shape,0.14732176
+course,29,shape,0.047020286
+course,30,shape,0.08062318
+course,31,shape,0.037999988
+course,32,shape,0.0
+course,33,shape,0.020585537
+course,34,shape,0.12053335
+course,35,shape,0.14895654
+course,36,shape,0.2709913
+course,37,shape,0.21150148
+course,38,shape,0.06130436
+course,39,shape,0.072817385
+course,40,shape,0.053681195
+course,41,shape,0.0
+course,42,shape,0.039747834
+course,43,shape,0.13611305
+course,44,shape,0.1698609
+course,45,shape,0.31033337
+course,46,shape,0.24127537
+course,47,shape,0.054400027
+course,48,shape,0.07612175
+course,49,shape,0.056237683
+course,50,shape,0.0
+course,51,shape,0.030353606
+course,52,shape,0.1518957
+course,53,shape,0.18462026
+course,54,shape,0.30960003
+course,55,shape,0.25935072
+course,56,shape,0.078915894
+course,57,shape,0.083492756
+course,58,shape,0.06563479
+course,59,shape,0.00019997358
+course,60,fft_dct,0.1258406
+course,61,fft_dct,0.06753624
+course,62,fft_dct,0.05627247
+course,63,fft_dct,0.05093334
+course,64,fft_dct,0.036113024
+course,65,fft_dct,0.04146956
+course,66,fft_dct,0.035898566
+course,67,fft_dct,0.030962318
+course,68,fft_dct,0.038278252
+course,69,fft_dct,0.032710165
+course,70,fft_dct,0.05553335
+course,71,fft_dct,0.034553617
+course,72,fft_dct,0.04186666
+course,73,fft_dct,0.05066377
+course,74,fft_dct,0.048559368
+course,75,fft_dct,0.046869516
+course,76,fft_dct,0.033536255
+course,77,fft_dct,0.044055104
+course,78,fft_dct,0.041179717
+course,79,fft_dct,0.04302323
+course,80,fft_dct,0.040655077
+course,81,fft_dct,0.0454551
+course,82,fft_dct,0.046449274
+course,83,fft_dct,0.03927535
+course,84,fft_dct,0.052336246
+course,85,fft_dct,0.2245565
+course,86,fft_dct,0.067947805
+course,87,fft_dct,0.061310142
+course,88,fft_dct,0.05932173
+course,89,fft_dct,0.07123768
+course,90,fft_dct,0.070417404
+course,91,fft_dct,0.07242897
+course,92,fft_dct,0.044649273
+course,93,fft_dct,0.05739999
+course,94,fft_dct,0.031243473
+course,95,fft_dct,0.04938841
+course,96,fft_dct,0.042553604
+course,97,fft_dct,0.038553625
+course,98,fft_dct,0.046872467
+course,99,fft_dct,0.043255076
+course,100,fft_dct,0.07262319
+course,101,fft_dct,0.07103771
+course,102,fft_dct,0.10600865
+course,103,fft_dct,0.12376231
+course,104,fft_dct,0.08117974
+course,105,fft_dct,0.03089565
+course,106,fft_dct,0.04198265
+course,107,fft_dct,0.05404061
+course,108,fft_dct,0.08272749
+course,109,fft_dct,0.03688985
+course,110,fft_dct,0.059449285
+course,111,fft_dct,0.07306379
+course,112,fft_dct,0.088060886
+course,113,fft_dct,0.0991855
+course,114,fft_dct,0.06501159
+course,115,fft_dct,0.083599985
+course,116,fft_dct,0.31897682
+course,117,fft_dct,0.43648696
+course,118,fft_dct,0.19244641
+course,119,fft_dct,0.053985506
+course,120,fft_dct,0.07010144
+course,121,fft_dct,0.04235074
+course,122,fft_dct,0.098576844
+course,123,fft_dct,0.06871885
+course,124,fft_dct,0.06359421
+course,125,fft_dct,0.041437685
+course,126,fft_dct,0.046492755
+course,127,fft_dct,0.041052163
+course,128,fft_dct,0.041295648
+course,129,fft_dct,0.05016233
+course,130,fft_dct,0.04089275
+course,131,fft_dct,0.033359423
+course,132,fft_dct,0.06902605
+course,133,fft_dct,0.0680145
+course,134,fft_dct,0.10474783
+course,135,fft_dct,0.12635362
+course,136,fft_dct,0.08132756
+course,137,fft_dct,0.027924597
+course,138,fft_dct,0.031655073
+course,139,fft_dct,0.051286995
+course,140,fft_dct,0.08314204
+course,141,fft_dct,0.035826087
+course,142,fft_dct,0.054915935
+course,143,fft_dct,0.07471013
+course,144,fft_dct,0.08413911
+course,145,fft_dct,0.097498536
+course,146,fft_dct,0.065286994
+course,147,fft_dct,0.083756536
+course,148,fft_dct,0.31943768
+course,149,fft_dct,0.44012755
+course,150,fft_dct,0.18949568
+course,151,fft_dct,0.0499942
+course,152,fft_dct,0.06633043
+course,153,fft_dct,0.043298572
+course,154,fft_dct,0.098768115
+course,155,fft_dct,0.06803477
+course,156,fft_dct,0.06426376
+course,157,fft_dct,0.065171
+course,158,fft_dct,0.07871014
+course,159,fft_dct,0.067982614
+course,160,fft_dct,0.030886948
+course,161,fft_dct,0.036744893
+course,162,fft_dct,0.0345971
+course,163,fft_dct,0.022255063
+course,164,fft_dct,0.029826105
+course,165,fft_dct,0.029556528
+course,166,fft_dct,0.0319826
+course,167,fft_dct,0.0362145
+course,168,fft_dct,0.028539121
+course,169,fft_dct,0.034843504
+course,170,fft_dct,0.05089563
+course,171,fft_dct,0.05063188
+course,172,fft_dct,0.058327556
+course,173,fft_dct,0.05553913
+course,174,fft_dct,0.051843464
+course,175,fft_dct,0.021208644
+course,176,fft_dct,0.026220262
+course,177,fft_dct,0.017736256
+course,178,fft_dct,0.024446368
+course,179,fft_dct,0.023759425
+course,180,fft_dct,0.029437691
+course,181,fft_dct,0.037171036
+course,182,fft_dct,0.035478234
+course,183,fft_dct,0.037823185
+course,184,fft_dct,0.037599996
+course,185,fft_dct,0.035400003
+course,186,fft_dct,0.03690724
+course,187,fft_dct,0.04295653
+course,188,fft_dct,0.028513074
+course,189,fft_dct,0.07162898
+course,190,fft_dct,0.11405215
+course,191,fft_dct,0.3526261
+course,192,fft_dct,0.29801452
+course,193,fft_dct,0.25710726
+course,194,fft_dct,0.21378261
+course,195,fft_dct,0.23517972
+course,196,fft_dct,0.123411596
+course,197,fft_dct,0.18457097
+course,198,charge_comparison,0.0432145
+course,199,charge_comparison,0.060753644
+course,200,charge_comparison,0.050765216
+course,201,charge_comparison,0.046188414
+course,202,charge_comparison,0.038113058
+course,203,charge_comparison,0.029933333
+course,204,charge_comparison,0.04161161
+course,205,charge_comparison,0.05609852
+course,206,charge_comparison,0.049831927
+course,207,charge_comparison,0.043689847
+course,208,charge_comparison,0.044281155
+course,209,charge_comparison,0.034472466
+course,210,charge_comparison,0.04171598
+course,211,charge_comparison,0.05314201
+course,212,charge_comparison,0.04617101
+course,213,charge_comparison,0.04475072
+course,214,charge_comparison,0.04096231
+course,215,charge_comparison,0.036240578
+course,216,charge_comparison,0.042037666
+course,217,charge_comparison,0.047878265
+course,218,charge_comparison,0.046556532
+course,219,charge_comparison,0.046275377
+course,220,charge_comparison,0.04133624
+course,221,charge_comparison,0.0381594
+NE213A,0,shape,0.21339999
+NE213A,1,shape,0.45220003
+NE213A,2,shape,0.34440002
+NE213A,3,shape,0.6692
+NE213A,4,shape,0.47800002
+NE213A,5,shape,0.48000002
+NE213A,6,shape,0.485
+NE213A,7,shape,0.5412
+NE213A,8,shape,0.4814
+NE213A,9,shape,0.5056
+NE213A,10,shape,0.5084
+NE213A,11,shape,0.4972
+NE213A,12,shape,0.48560002
+NE213A,13,shape,0.5066
+NE213A,14,shape,0.5442
+NE213A,15,shape,0.1918
+NE213A,16,shape,0.3894
+NE213A,17,shape,0.16659999
+NE213A,18,shape,0.24080002
+NE213A,19,shape,0.2734
+NE213A,20,shape,0.337
+NE213A,21,shape,0.1518
+NE213A,22,shape,0.2812
+NE213A,23,shape,0.12600002
+NE213A,24,shape,0.40899998
+NE213A,25,shape,0.1948
+NE213A,26,shape,0.14100003
+NE213A,27,shape,0.2744
+NE213A,28,shape,0.13080001
+NE213A,29,shape,0.403
+NE213A,30,shape,0.2112
+NE213A,31,shape,0.143
+NE213A,32,shape,0.0
+NE213A,33,shape,0.50879997
+NE213A,34,shape,0.17840004
+NE213A,35,shape,0.2216
+NE213A,36,shape,0.54499996
+NE213A,37,shape,0.35500002
+NE213A,38,shape,0.44840002
+NE213A,39,shape,0.21399999
+NE213A,40,shape,0.17619997
+NE213A,41,shape,0.0
+NE213A,42,shape,0.75939995
+NE213A,43,shape,0.40339997
+NE213A,44,shape,0.361
+NE213A,45,shape,0.13860002
+NE213A,46,shape,0.137
+NE213A,47,shape,0.728
+NE213A,48,shape,0.2746
+NE213A,49,shape,0.5176
+NE213A,50,shape,0.0
+NE213A,51,shape,0.20519999
+NE213A,52,shape,0.21860003
+NE213A,53,shape,0.4586
+NE213A,54,shape,0.73080003
+NE213A,55,shape,0.5554
+NE213A,56,shape,0.2584
+NE213A,57,shape,0.24239999
+NE213A,58,shape,0.15560001
+NE213A,59,shape,0.00019997358
+NE213A,60,fft_dct,0.74840003
+NE213A,61,fft_dct,0.6244
+NE213A,62,fft_dct,0.4022
+NE213A,63,fft_dct,0.45180002
+NE213A,64,fft_dct,0.49980003
+NE213A,65,fft_dct,0.39360005
+NE213A,66,fft_dct,0.4256
+NE213A,67,fft_dct,0.38060004
+NE213A,68,fft_dct,0.3738
+NE213A,69,fft_dct,0.2988
+NE213A,70,fft_dct,0.2694
+NE213A,71,fft_dct,0.29500002
+NE213A,72,fft_dct,0.1958
+NE213A,73,fft_dct,0.1588
+NE213A,74,fft_dct,0.13379997
+NE213A,75,fft_dct,0.1458
+NE213A,76,fft_dct,0.12220001
+NE213A,77,fft_dct,0.095400006
+NE213A,78,fft_dct,0.08880001
+NE213A,79,fft_dct,0.07580002
+NE213A,80,fft_dct,0.06480001
+NE213A,81,fft_dct,0.2004
+NE213A,82,fft_dct,0.163
+NE213A,83,fft_dct,0.09300001
+NE213A,84,fft_dct,0.22620001
+NE213A,85,fft_dct,0.14279997
+NE213A,86,fft_dct,0.183
+NE213A,87,fft_dct,0.23460001
+NE213A,88,fft_dct,0.3334
+NE213A,89,fft_dct,0.30399996
+NE213A,90,fft_dct,0.2896
+NE213A,91,fft_dct,0.39740002
+NE213A,92,fft_dct,0.35599998
+NE213A,93,fft_dct,0.4214
+NE213A,94,fft_dct,0.37440002
+NE213A,95,fft_dct,0.2446
+NE213A,96,fft_dct,0.26
+NE213A,97,fft_dct,0.21000001
+NE213A,98,fft_dct,0.18300001
+NE213A,99,fft_dct,0.10080004
+NE213A,100,fft_dct,0.2928
+NE213A,101,fft_dct,0.23719999
+NE213A,102,fft_dct,0.09440002
+NE213A,103,fft_dct,0.076600015
+NE213A,104,fft_dct,0.2026
+NE213A,105,fft_dct,0.17360002
+NE213A,106,fft_dct,0.42020002
+NE213A,107,fft_dct,0.07960001
+NE213A,108,fft_dct,0.09139997
+NE213A,109,fft_dct,0.32340002
+NE213A,110,fft_dct,0.28219998
+NE213A,111,fft_dct,0.11660001
+NE213A,112,fft_dct,0.108799994
+NE213A,113,fft_dct,0.3578
+NE213A,114,fft_dct,0.15100002
+NE213A,115,fft_dct,0.18539998
+NE213A,116,fft_dct,0.33499998
+NE213A,117,fft_dct,0.4608
+NE213A,118,fft_dct,0.213
+NE213A,119,fft_dct,0.109
+NE213A,120,fft_dct,0.20019999
+NE213A,121,fft_dct,0.1584
+NE213A,122,fft_dct,0.1472
+NE213A,123,fft_dct,0.16900001
+NE213A,124,fft_dct,0.18480001
+NE213A,125,fft_dct,0.47100002
+NE213A,126,fft_dct,0.3068
+NE213A,127,fft_dct,0.18920001
+NE213A,128,fft_dct,0.2794
+NE213A,129,fft_dct,0.20200002
+NE213A,130,fft_dct,0.1616
+NE213A,131,fft_dct,0.09719998
+NE213A,132,fft_dct,0.3046
+NE213A,133,fft_dct,0.21460003
+NE213A,134,fft_dct,0.1304
+NE213A,135,fft_dct,0.08320001
+NE213A,136,fft_dct,0.16460001
+NE213A,137,fft_dct,0.16200003
+NE213A,138,fft_dct,0.39940003
+NE213A,139,fft_dct,0.0696
+NE213A,140,fft_dct,0.09140003
+NE213A,141,fft_dct,0.3106
+NE213A,142,fft_dct,0.27080002
+NE213A,143,fft_dct,0.11560002
+NE213A,144,fft_dct,0.10980001
+NE213A,145,fft_dct,0.3588
+NE213A,146,fft_dct,0.1458
+NE213A,147,fft_dct,0.18240002
+NE213A,148,fft_dct,0.33020002
+NE213A,149,fft_dct,0.45560002
+NE213A,150,fft_dct,0.2044
+NE213A,151,fft_dct,0.105400026
+NE213A,152,fft_dct,0.20019999
+NE213A,153,fft_dct,0.1532
+NE213A,154,fft_dct,0.1446
+NE213A,155,fft_dct,0.164
+NE213A,156,fft_dct,0.183
+NE213A,157,fft_dct,0.29040003
+NE213A,158,fft_dct,0.1564
+NE213A,159,fft_dct,0.75699997
+NE213A,160,fft_dct,0.6076
+NE213A,161,fft_dct,0.7774
+NE213A,162,fft_dct,0.6716
+NE213A,163,fft_dct,0.39380002
+NE213A,164,fft_dct,0.4304
+NE213A,165,fft_dct,0.2042
+NE213A,166,fft_dct,0.101799995
+NE213A,167,fft_dct,0.083000004
+NE213A,168,fft_dct,0.24400002
+NE213A,169,fft_dct,0.4438
+NE213A,170,fft_dct,0.535
+NE213A,171,fft_dct,0.5772
+NE213A,172,fft_dct,0.6186
+NE213A,173,fft_dct,0.6036
+NE213A,174,fft_dct,0.4396
+NE213A,175,fft_dct,0.4216
+NE213A,176,fft_dct,0.43500003
+NE213A,177,fft_dct,0.29000002
+NE213A,178,fft_dct,0.344
+NE213A,179,fft_dct,0.38020003
+NE213A,180,fft_dct,0.2408
+NE213A,181,fft_dct,0.284
+NE213A,182,fft_dct,0.3622
+NE213A,183,fft_dct,0.32840002
+NE213A,184,fft_dct,0.451
+NE213A,185,fft_dct,0.47619998
+NE213A,186,fft_dct,0.298
+NE213A,187,fft_dct,0.3282
+NE213A,188,fft_dct,0.2872
+NE213A,189,fft_dct,0.2784
+NE213A,190,fft_dct,0.3282
+NE213A,191,fft_dct,0.4354
+NE213A,192,fft_dct,0.3068
+NE213A,193,fft_dct,0.1268
+NE213A,194,fft_dct,0.134
+NE213A,195,fft_dct,0.36280003
+NE213A,196,fft_dct,0.15200001
+NE213A,197,fft_dct,0.3224
+NE213A,198,charge_comparison,0.40319997
+NE213A,199,charge_comparison,0.4668
+NE213A,200,charge_comparison,0.4916
+NE213A,201,charge_comparison,0.4656
+NE213A,202,charge_comparison,0.4368
+NE213A,203,charge_comparison,0.4194
+NE213A,204,charge_comparison,0.47480002
+NE213A,205,charge_comparison,0.52320004
+NE213A,206,charge_comparison,0.53980005
+NE213A,207,charge_comparison,0.52980006
+NE213A,208,charge_comparison,0.52259994
+NE213A,209,charge_comparison,0.52279997
+NE213A,210,charge_comparison,0.545
+NE213A,211,charge_comparison,0.5852
+NE213A,212,charge_comparison,0.5962
+NE213A,213,charge_comparison,0.59440005
+NE213A,214,charge_comparison,0.6496
+NE213A,215,charge_comparison,0.7022
+NE213A,216,charge_comparison,0.5308
+NE213A,217,charge_comparison,0.569
+NE213A,218,charge_comparison,0.57420003
+NE213A,219,charge_comparison,0.57240003
+NE213A,220,charge_comparison,0.579
+NE213A,221,charge_comparison,0.62380004
+Maedgen,0,shape,0.41261494
+Maedgen,1,shape,0.34231257
+Maedgen,2,shape,0.45827055
+Maedgen,3,shape,0.2669382
+Maedgen,4,shape,0.040041983
+Maedgen,5,shape,0.19839442
+Maedgen,6,shape,0.21153206
+Maedgen,7,shape,0.39471188
+Maedgen,8,shape,0.20429945
+Maedgen,9,shape,0.1834085
+Maedgen,10,shape,0.18226337
+Maedgen,11,shape,0.21091187
+Maedgen,12,shape,0.26007187
+Maedgen,13,shape,0.34756073
+Maedgen,14,shape,0.41856712
+Maedgen,15,shape,0.26771206
+Maedgen,16,shape,0.30710134
+Maedgen,17,shape,0.18694848
+Maedgen,18,shape,0.49836156
+Maedgen,19,shape,0.48365813
+Maedgen,20,shape,0.14377546
+Maedgen,21,shape,0.30747873
+Maedgen,22,shape,0.085380614
+Maedgen,23,shape,0.3180002
+Maedgen,24,shape,0.19589835
+Maedgen,25,shape,0.22495967
+Maedgen,26,shape,0.24474308
+Maedgen,27,shape,0.42894855
+Maedgen,28,shape,0.2292633
+Maedgen,29,shape,0.22682995
+Maedgen,30,shape,0.23871118
+Maedgen,31,shape,0.10451889
+Maedgen,32,shape,0.0
+Maedgen,33,shape,0.2483604
+Maedgen,34,shape,0.31009084
+Maedgen,35,shape,0.37798938
+Maedgen,36,shape,0.60129964
+Maedgen,37,shape,0.4066196
+Maedgen,38,shape,0.29895335
+Maedgen,39,shape,0.3005187
+Maedgen,40,shape,0.16324383
+Maedgen,41,shape,0.0
+Maedgen,42,shape,0.28511906
+Maedgen,43,shape,0.3716641
+Maedgen,44,shape,0.48843658
+Maedgen,45,shape,0.69887155
+Maedgen,46,shape,0.4907778
+Maedgen,47,shape,0.3501597
+Maedgen,48,shape,0.35142243
+Maedgen,49,shape,0.16833931
+Maedgen,50,shape,0.0
+Maedgen,51,shape,0.3067463
+Maedgen,52,shape,0.4181136
+Maedgen,53,shape,0.58365643
+Maedgen,54,shape,0.7670844
+Maedgen,55,shape,0.57463837
+Maedgen,56,shape,0.38915968
+Maedgen,57,shape,0.3950092
+Maedgen,58,shape,0.19463614
+Maedgen,59,shape,0.00019997358
+Maedgen,60,fft_dct,0.63229907
+Maedgen,61,fft_dct,0.29558107
+Maedgen,62,fft_dct,0.20202331
+Maedgen,63,fft_dct,0.18166463
+Maedgen,64,fft_dct,0.18095438
+Maedgen,65,fft_dct,0.19700254
+Maedgen,66,fft_dct,0.23395474
+Maedgen,67,fft_dct,0.25784397
+Maedgen,68,fft_dct,0.2953404
+Maedgen,69,fft_dct,0.35304958
+Maedgen,70,fft_dct,0.38843542
+Maedgen,71,fft_dct,0.41203523
+Maedgen,72,fft_dct,0.43420744
+Maedgen,73,fft_dct,0.44946945
+Maedgen,74,fft_dct,0.4505589
+Maedgen,75,fft_dct,0.44600028
+Maedgen,76,fft_dct,0.44001412
+Maedgen,77,fft_dct,0.44729686
+Maedgen,78,fft_dct,0.4450965
+Maedgen,79,fft_dct,0.4572774
+Maedgen,80,fft_dct,0.48175678
+Maedgen,81,fft_dct,0.5092666
+Maedgen,82,fft_dct,0.531452
+Maedgen,83,fft_dct,0.54165256
+Maedgen,84,fft_dct,0.54356897
+Maedgen,85,fft_dct,0.3580231
+Maedgen,86,fft_dct,0.5612654
+Maedgen,87,fft_dct,0.57624483
+Maedgen,88,fft_dct,0.59091353
+Maedgen,89,fft_dct,0.59943724
+Maedgen,90,fft_dct,0.5678094
+Maedgen,91,fft_dct,0.57609975
+Maedgen,92,fft_dct,0.59534043
+Maedgen,93,fft_dct,0.16254048
+Maedgen,94,fft_dct,0.38308755
+Maedgen,95,fft_dct,0.3674317
+Maedgen,96,fft_dct,0.33574226
+Maedgen,97,fft_dct,0.30667382
+Maedgen,98,fft_dct,0.27789488
+Maedgen,99,fft_dct,0.22384027
+Maedgen,100,fft_dct,0.21239847
+Maedgen,101,fft_dct,0.19936919
+Maedgen,102,fft_dct,0.20657498
+Maedgen,103,fft_dct,0.2070226
+Maedgen,104,fft_dct,0.17489105
+Maedgen,105,fft_dct,0.11616707
+Maedgen,106,fft_dct,0.086435616
+Maedgen,107,fft_dct,0.13257384
+Maedgen,108,fft_dct,0.17304999
+Maedgen,109,fft_dct,0.14092553
+Maedgen,110,fft_dct,0.1245603
+Maedgen,111,fft_dct,0.11697453
+Maedgen,112,fft_dct,0.10107845
+Maedgen,113,fft_dct,0.111257434
+Maedgen,114,fft_dct,0.116699874
+Maedgen,115,fft_dct,0.11861575
+Maedgen,116,fft_dct,0.4608226
+Maedgen,117,fft_dct,0.5844226
+Maedgen,118,fft_dct,0.3270223
+Maedgen,119,fft_dct,0.15191257
+Maedgen,120,fft_dct,0.13756686
+Maedgen,121,fft_dct,0.14040947
+Maedgen,122,fft_dct,0.20723695
+Maedgen,123,fft_dct,0.2004019
+Maedgen,124,fft_dct,0.10425717
+Maedgen,125,fft_dct,0.22027072
+Maedgen,126,fft_dct,0.39060456
+Maedgen,127,fft_dct,0.31412992
+Maedgen,128,fft_dct,0.33542514
+Maedgen,129,fft_dct,0.29525945
+Maedgen,130,fft_dct,0.22418487
+Maedgen,131,fft_dct,0.22835767
+Maedgen,132,fft_dct,0.23592824
+Maedgen,133,fft_dct,0.19015497
+Maedgen,134,fft_dct,0.20301545
+Maedgen,135,fft_dct,0.21200192
+Maedgen,136,fft_dct,0.176781
+Maedgen,137,fft_dct,0.10637361
+Maedgen,138,fft_dct,0.08455306
+Maedgen,139,fft_dct,0.13439465
+Maedgen,140,fft_dct,0.1717053
+Maedgen,141,fft_dct,0.14300174
+Maedgen,142,fft_dct,0.12239456
+Maedgen,143,fft_dct,0.11556059
+Maedgen,144,fft_dct,0.103823125
+Maedgen,145,fft_dct,0.10542303
+Maedgen,146,fft_dct,0.11872709
+Maedgen,147,fft_dct,0.11587089
+Maedgen,148,fft_dct,0.46351916
+Maedgen,149,fft_dct,0.5813257
+Maedgen,150,fft_dct,0.3187747
+Maedgen,151,fft_dct,0.15017408
+Maedgen,152,fft_dct,0.13763696
+Maedgen,153,fft_dct,0.14034128
+Maedgen,154,fft_dct,0.20634103
+Maedgen,155,fft_dct,0.20473379
+Maedgen,156,fft_dct,0.10708439
+Maedgen,157,fft_dct,0.36878747
+Maedgen,158,fft_dct,0.4000274
+Maedgen,159,fft_dct,0.64681625
+Maedgen,160,fft_dct,0.71973217
+Maedgen,161,fft_dct,0.56747746
+Maedgen,162,fft_dct,0.3283677
+Maedgen,163,fft_dct,0.14400917
+Maedgen,164,fft_dct,0.0723879
+Maedgen,165,fft_dct,0.17394939
+Maedgen,166,fft_dct,0.2876659
+Maedgen,167,fft_dct,0.3766936
+Maedgen,168,fft_dct,0.45417565
+Maedgen,169,fft_dct,0.51472723
+Maedgen,170,fft_dct,0.5549681
+Maedgen,171,fft_dct,0.5335679
+Maedgen,172,fft_dct,0.4762507
+Maedgen,173,fft_dct,0.35375446
+Maedgen,174,fft_dct,0.24336913
+Maedgen,175,fft_dct,0.14258936
+Maedgen,176,fft_dct,0.09143068
+Maedgen,177,fft_dct,0.0799666
+Maedgen,178,fft_dct,0.068387255
+Maedgen,179,fft_dct,0.07038225
+Maedgen,180,fft_dct,0.08508538
+Maedgen,181,fft_dct,0.10677031
+Maedgen,182,fft_dct,0.14910096
+Maedgen,183,fft_dct,0.20933437
+Maedgen,184,fft_dct,0.26562387
+Maedgen,185,fft_dct,0.34299725
+Maedgen,186,fft_dct,0.43404514
+Maedgen,187,fft_dct,0.50481737
+Maedgen,188,fft_dct,0.5493343
+Maedgen,189,fft_dct,0.25729713
+Maedgen,190,fft_dct,0.4509404
+Maedgen,191,fft_dct,0.40392536
+Maedgen,192,fft_dct,0.14842632
+Maedgen,193,fft_dct,0.11292608
+Maedgen,194,fft_dct,0.09540792
+Maedgen,195,fft_dct,0.3597267
+Maedgen,196,fft_dct,0.23551178
+Maedgen,197,fft_dct,0.13908648
+Maedgen,198,charge_comparison,0.11767918
+Maedgen,199,charge_comparison,0.10333264
+Maedgen,200,charge_comparison,0.24619417
+Maedgen,201,charge_comparison,0.2472426
+Maedgen,202,charge_comparison,0.19474001
+Maedgen,203,charge_comparison,0.12379545
+Maedgen,204,charge_comparison,0.1263476
+Maedgen,205,charge_comparison,0.1755188
+Maedgen,206,charge_comparison,0.28953892
+Maedgen,207,charge_comparison,0.2942285
+Maedgen,208,charge_comparison,0.26840127
+Maedgen,209,charge_comparison,0.24849786
+Maedgen,210,charge_comparison,0.1515826
+Maedgen,211,charge_comparison,0.20720819
+Maedgen,212,charge_comparison,0.29963532
+Maedgen,213,charge_comparison,0.30252507
+Maedgen,214,charge_comparison,0.2810559
+Maedgen,215,charge_comparison,0.2645939
+Maedgen,216,charge_comparison,0.16361666
+Maedgen,217,charge_comparison,0.21276696
+Maedgen,218,charge_comparison,0.29703534
+Maedgen,219,charge_comparison,0.2946284
+Maedgen,220,charge_comparison,0.27384225
+Maedgen,221,charge_comparison,0.25520092
+CLYC,0,shape,1.0
+CLYC,1,shape,1.0
+CLYC,2,shape,0.998
+CLYC,3,shape,1.0
+CLYC,4,shape,1.0
+CLYC,5,shape,1.0
+CLYC,6,shape,0.9996
+CLYC,7,shape,0.9994
+CLYC,8,shape,1.0
+CLYC,9,shape,1.0
+CLYC,10,shape,1.0
+CLYC,11,shape,1.0
+CLYC,12,shape,1.0
+CLYC,13,shape,1.0
+CLYC,14,shape,1.0
+CLYC,15,shape,1.0
+CLYC,16,shape,1.0
+CLYC,17,shape,0.821
+CLYC,18,shape,0.9966
+CLYC,19,shape,0.94960004
+CLYC,20,shape,1.0
+CLYC,21,shape,0.9802
+CLYC,22,shape,1.0
+CLYC,23,shape,1.0
+CLYC,24,shape,1.0
+CLYC,25,shape,0.1954
+CLYC,26,shape,0.1782
+CLYC,27,shape,0.40660003
+CLYC,28,shape,0.46180004
+CLYC,29,shape,1.0
+CLYC,30,shape,0.50600004
+CLYC,31,shape,0.5512
+CLYC,32,shape,1.0
+CLYC,33,shape,1.0
+CLYC,34,shape,0.4888
+CLYC,35,shape,0.4756
+CLYC,36,shape,0.369
+CLYC,37,shape,0.5442
+CLYC,38,shape,1.0
+CLYC,39,shape,0.46040004
+CLYC,40,shape,0.7874
+CLYC,41,shape,1.0
+CLYC,42,shape,1.0
+CLYC,43,shape,0.5782
+CLYC,44,shape,0.5542
+CLYC,45,shape,0.322
+CLYC,46,shape,0.5614
+CLYC,47,shape,1.0
+CLYC,48,shape,0.4256
+CLYC,49,shape,0.8224
+CLYC,50,shape,1.0
+CLYC,51,shape,1.0
+CLYC,52,shape,0.6122
+CLYC,53,shape,0.581
+CLYC,54,shape,0.305
+CLYC,55,shape,0.5674
+CLYC,56,shape,1.0
+CLYC,57,shape,0.40359998
+CLYC,58,shape,0.8254
+CLYC,59,shape,1.0
+CLYC,60,fft_dct,0.998
+CLYC,61,fft_dct,1.0
+CLYC,62,fft_dct,1.0
+CLYC,63,fft_dct,1.0
+CLYC,64,fft_dct,1.0
+CLYC,65,fft_dct,1.0
+CLYC,66,fft_dct,1.0
+CLYC,67,fft_dct,1.0
+CLYC,68,fft_dct,1.0
+CLYC,69,fft_dct,1.0
+CLYC,70,fft_dct,1.0
+CLYC,71,fft_dct,1.0
+CLYC,72,fft_dct,1.0
+CLYC,73,fft_dct,1.0
+CLYC,74,fft_dct,1.0
+CLYC,75,fft_dct,1.0
+CLYC,76,fft_dct,0.99960005
+CLYC,77,fft_dct,0.9998
+CLYC,78,fft_dct,1.0
+CLYC,79,fft_dct,1.0
+CLYC,80,fft_dct,0.9998
+CLYC,81,fft_dct,0.9996
+CLYC,82,fft_dct,0.9994
+CLYC,83,fft_dct,0.99880004
+CLYC,84,fft_dct,0.9986
+CLYC,85,fft_dct,0.9982
+CLYC,86,fft_dct,0.9984
+CLYC,87,fft_dct,0.997
+CLYC,88,fft_dct,0.99560004
+CLYC,89,fft_dct,0.994
+CLYC,90,fft_dct,0.99340004
+CLYC,91,fft_dct,0.9916
+CLYC,92,fft_dct,0.9882
+CLYC,93,fft_dct,1.0
+CLYC,94,fft_dct,0.786
+CLYC,95,fft_dct,0.366
+CLYC,96,fft_dct,0.5966
+CLYC,97,fft_dct,0.6776
+CLYC,98,fft_dct,0.70900005
+CLYC,99,fft_dct,0.71800005
+CLYC,100,fft_dct,0.7192
+CLYC,101,fft_dct,0.71320003
+CLYC,102,fft_dct,0.7094
+CLYC,103,fft_dct,0.69280005
+CLYC,104,fft_dct,0.6938
+CLYC,105,fft_dct,0.68219995
+CLYC,106,fft_dct,0.6714
+CLYC,107,fft_dct,0.6744
+CLYC,108,fft_dct,0.664
+CLYC,109,fft_dct,0.6216
+CLYC,110,fft_dct,0.643
+CLYC,111,fft_dct,0.6524
+CLYC,112,fft_dct,0.6376
+CLYC,113,fft_dct,0.6196
+CLYC,114,fft_dct,0.5988
+CLYC,115,fft_dct,0.56299996
+CLYC,116,fft_dct,0.68
+CLYC,117,fft_dct,0.7278
+CLYC,118,fft_dct,0.61840004
+CLYC,119,fft_dct,0.53720003
+CLYC,120,fft_dct,0.5134
+CLYC,121,fft_dct,0.5058
+CLYC,122,fft_dct,0.5354
+CLYC,123,fft_dct,0.5128
+CLYC,124,fft_dct,0.4518
+CLYC,125,fft_dct,1.0
+CLYC,126,fft_dct,0.7844
+CLYC,127,fft_dct,0.3086
+CLYC,128,fft_dct,0.5996
+CLYC,129,fft_dct,0.6734
+CLYC,130,fft_dct,0.699
+CLYC,131,fft_dct,0.708
+CLYC,132,fft_dct,0.7196
+CLYC,133,fft_dct,0.7108
+CLYC,134,fft_dct,0.7048
+CLYC,135,fft_dct,0.69079995
+CLYC,136,fft_dct,0.69200003
+CLYC,137,fft_dct,0.679
+CLYC,138,fft_dct,0.6692
+CLYC,139,fft_dct,0.67260003
+CLYC,140,fft_dct,0.656
+CLYC,141,fft_dct,0.6182
+CLYC,142,fft_dct,0.6346
+CLYC,143,fft_dct,0.6524
+CLYC,144,fft_dct,0.6356
+CLYC,145,fft_dct,0.6168
+CLYC,146,fft_dct,0.5928
+CLYC,147,fft_dct,0.5542
+CLYC,148,fft_dct,0.67700005
+CLYC,149,fft_dct,0.7278
+CLYC,150,fft_dct,0.6186
+CLYC,151,fft_dct,0.5338
+CLYC,152,fft_dct,0.509
+CLYC,153,fft_dct,0.5036
+CLYC,154,fft_dct,0.5322
+CLYC,155,fft_dct,0.5096
+CLYC,156,fft_dct,0.44920003
+CLYC,157,fft_dct,1.0
+CLYC,158,fft_dct,0.13180003
+CLYC,159,fft_dct,0.9986
+CLYC,160,fft_dct,0.99380004
+CLYC,161,fft_dct,0.99520004
+CLYC,162,fft_dct,0.95919997
+CLYC,163,fft_dct,0.84499997
+CLYC,164,fft_dct,0.48560002
+CLYC,165,fft_dct,0.9296
+CLYC,166,fft_dct,0.9916
+CLYC,167,fft_dct,0.9986
+CLYC,168,fft_dct,0.9992
+CLYC,169,fft_dct,0.99920005
+CLYC,170,fft_dct,0.9998
+CLYC,171,fft_dct,0.9998
+CLYC,172,fft_dct,1.0
+CLYC,173,fft_dct,0.9998
+CLYC,174,fft_dct,0.999
+CLYC,175,fft_dct,0.9986
+CLYC,176,fft_dct,0.994
+CLYC,177,fft_dct,0.976
+CLYC,178,fft_dct,0.9326
+CLYC,179,fft_dct,0.765
+CLYC,180,fft_dct,0.4174
+CLYC,181,fft_dct,0.6564
+CLYC,182,fft_dct,0.8646
+CLYC,183,fft_dct,0.9424
+CLYC,184,fft_dct,0.967
+CLYC,185,fft_dct,0.98480004
+CLYC,186,fft_dct,0.9878
+CLYC,187,fft_dct,0.9926
+CLYC,188,fft_dct,0.9892
+CLYC,189,fft_dct,1.0
+CLYC,190,fft_dct,1.0
+CLYC,191,fft_dct,1.0
+CLYC,192,fft_dct,0.995
+CLYC,193,fft_dct,0.9908
+CLYC,194,fft_dct,0.976
+CLYC,195,fft_dct,0.9788
+CLYC,196,fft_dct,0.9012
+CLYC,197,fft_dct,1.0
+CLYC,198,charge_comparison,1.0
+CLYC,199,charge_comparison,1.0
+CLYC,200,charge_comparison,1.0
+CLYC,201,charge_comparison,1.0
+CLYC,202,charge_comparison,1.0
+CLYC,203,charge_comparison,1.0
+CLYC,204,charge_comparison,1.0
+CLYC,205,charge_comparison,1.0
+CLYC,206,charge_comparison,1.0
+CLYC,207,charge_comparison,1.0
+CLYC,208,charge_comparison,1.0
+CLYC,209,charge_comparison,1.0
+CLYC,210,charge_comparison,1.0
+CLYC,211,charge_comparison,1.0
+CLYC,212,charge_comparison,1.0
+CLYC,213,charge_comparison,1.0
+CLYC,214,charge_comparison,1.0
+CLYC,215,charge_comparison,1.0
+CLYC,216,charge_comparison,1.0
+CLYC,217,charge_comparison,1.0
+CLYC,218,charge_comparison,1.0
+CLYC,219,charge_comparison,1.0
+CLYC,220,charge_comparison,1.0
+CLYC,221,charge_comparison,1.0
+NE213A extended,0,shape,0.5884
+NE213A extended,1,shape,0.71940005
+NE213A extended,2,shape,0.4582
+NE213A extended,3,shape,0.6162
+NE213A extended,4,shape,0.7312
+NE213A extended,5,shape,0.8004
+NE213A extended,6,shape,0.7686
+NE213A extended,7,shape,0.6206
+NE213A extended,8,shape,0.79920006
+NE213A extended,9,shape,0.8212
+NE213A extended,10,shape,0.8194
+NE213A extended,11,shape,0.79440004
+NE213A extended,12,shape,0.7692
+NE213A extended,13,shape,0.7222
+NE213A extended,14,shape,0.6556
+NE213A extended,15,shape,0.4942
+NE213A extended,16,shape,0.38239998
+NE213A extended,17,shape,0.4922
+NE213A extended,18,shape,0.2286
+NE213A extended,19,shape,0.16600001
+NE213A extended,20,shape,0.6602
+NE213A extended,21,shape,0.40960002
+NE213A extended,22,shape,0.3786
+NE213A extended,23,shape,0.17499995
+NE213A extended,24,shape,0.754
+NE213A extended,25,shape,0.64280003
+NE213A extended,26,shape,0.50380003
+NE213A extended,27,shape,0.56780005
+NE213A extended,28,shape,0.35079998
+NE213A extended,29,shape,0.6108
+NE213A extended,30,shape,0.59000003
+NE213A extended,31,shape,0.2686
+NE213A extended,32,shape,0.0027999878
+NE213A extended,33,shape,0.7608
+NE213A extended,34,shape,0.50960004
+NE213A extended,35,shape,0.26820004
+NE213A extended,36,shape,0.71180004
+NE213A extended,37,shape,0.5424
+NE213A extended,38,shape,0.655
+NE213A extended,39,shape,0.4986
+NE213A extended,40,shape,0.17240001
+NE213A extended,41,shape,0.0018000007
+NE213A extended,42,shape,0.8108
+NE213A extended,43,shape,0.5702
+NE213A extended,44,shape,0.495
+NE213A extended,45,shape,0.4212
+NE213A extended,46,shape,0.29860002
+NE213A extended,47,shape,0.7504
+NE213A extended,48,shape,0.5
+NE213A extended,49,shape,0.48540002
+NE213A extended,50,shape,0.00080001354
+NE213A extended,51,shape,0.3042
+NE213A extended,52,shape,0.2932
+NE213A extended,53,shape,0.5096
+NE213A extended,54,shape,0.796
+NE213A extended,55,shape,0.648
+NE213A extended,56,shape,0.33179998
+NE213A extended,57,shape,0.35039997
+NE213A extended,58,shape,0.17880002
+NE213A extended,59,shape,0.00080001354
+NE213A extended,60,fft_dct,0.75240004
+NE213A extended,61,fft_dct,0.7936
+NE213A extended,62,fft_dct,0.73
+NE213A extended,63,fft_dct,0.7666
+NE213A extended,64,fft_dct,0.7932
+NE213A extended,65,fft_dct,0.707
+NE213A extended,66,fft_dct,0.742
+NE213A extended,67,fft_dct,0.724
+NE213A extended,68,fft_dct,0.7066
+NE213A extended,69,fft_dct,0.6162
+NE213A extended,70,fft_dct,0.6172
+NE213A extended,71,fft_dct,0.6034
+NE213A extended,72,fft_dct,0.4708
+NE213A extended,73,fft_dct,0.48040003
+NE213A extended,74,fft_dct,0.4246
+NE213A extended,75,fft_dct,0.42020002
+NE213A extended,76,fft_dct,0.37860003
+NE213A extended,77,fft_dct,0.32020003
+NE213A extended,78,fft_dct,0.32920003
+NE213A extended,79,fft_dct,0.3164
+NE213A extended,80,fft_dct,0.30800003
+NE213A extended,81,fft_dct,0.2008
+NE213A extended,82,fft_dct,0.20300001
+NE213A extended,83,fft_dct,0.24999997
+NE213A extended,84,fft_dct,0.1282
+NE213A extended,85,fft_dct,0.2614
+NE213A extended,86,fft_dct,0.10320002
+NE213A extended,87,fft_dct,0.06560001
+NE213A extended,88,fft_dct,0.102
+NE213A extended,89,fft_dct,0.114800036
+NE213A extended,90,fft_dct,0.06300002
+NE213A extended,91,fft_dct,0.1918
+NE213A extended,92,fft_dct,0.20500004
+NE213A extended,93,fft_dct,0.7882
+NE213A extended,94,fft_dct,0.52760005
+NE213A extended,95,fft_dct,0.3028
+NE213A extended,96,fft_dct,0.3734
+NE213A extended,97,fft_dct,0.52260005
+NE213A extended,98,fft_dct,0.42760003
+NE213A extended,99,fft_dct,0.43600002
+NE213A extended,100,fft_dct,0.35520002
+NE213A extended,101,fft_dct,0.464
+NE213A extended,102,fft_dct,0.3928
+NE213A extended,103,fft_dct,0.4124
+NE213A extended,104,fft_dct,0.4702
+NE213A extended,105,fft_dct,0.50699997
+NE213A extended,106,fft_dct,0.5856
+NE213A extended,107,fft_dct,0.44460002
+NE213A extended,108,fft_dct,0.4354
+NE213A extended,109,fft_dct,0.523
+NE213A extended,110,fft_dct,0.53400004
+NE213A extended,111,fft_dct,0.50020003
+NE213A extended,112,fft_dct,0.5194
+NE213A extended,113,fft_dct,0.5642
+NE213A extended,114,fft_dct,0.52320004
+NE213A extended,115,fft_dct,0.51100004
+NE213A extended,116,fft_dct,0.176
+NE213A extended,117,fft_dct,0.22900003
+NE213A extended,118,fft_dct,0.3136
+NE213A extended,119,fft_dct,0.4738
+NE213A extended,120,fft_dct,0.5028
+NE213A extended,121,fft_dct,0.5004
+NE213A extended,122,fft_dct,0.41979998
+NE213A extended,123,fft_dct,0.4336
+NE213A extended,124,fft_dct,0.5136
+NE213A extended,125,fft_dct,0.8014
+NE213A extended,126,fft_dct,0.54339993
+NE213A extended,127,fft_dct,0.30200002
+NE213A extended,128,fft_dct,0.3408
+NE213A extended,129,fft_dct,0.50540006
+NE213A extended,130,fft_dct,0.42940003
+NE213A extended,131,fft_dct,0.4312
+NE213A extended,132,fft_dct,0.34319997
+NE213A extended,133,fft_dct,0.4512
+NE213A extended,134,fft_dct,0.3914
+NE213A extended,135,fft_dct,0.41
+NE213A extended,136,fft_dct,0.46220002
+NE213A extended,137,fft_dct,0.4978
+NE213A extended,138,fft_dct,0.5824
+NE213A extended,139,fft_dct,0.44280002
+NE213A extended,140,fft_dct,0.43140003
+NE213A extended,141,fft_dct,0.51479995
+NE213A extended,142,fft_dct,0.5274
+NE213A extended,143,fft_dct,0.4988
+NE213A extended,144,fft_dct,0.5136
+NE213A extended,145,fft_dct,0.56700003
+NE213A extended,146,fft_dct,0.5182
+NE213A extended,147,fft_dct,0.5068
+NE213A extended,148,fft_dct,0.16780001
+NE213A extended,149,fft_dct,0.22439998
+NE213A extended,150,fft_dct,0.30940002
+NE213A extended,151,fft_dct,0.47080004
+NE213A extended,152,fft_dct,0.4932
+NE213A extended,153,fft_dct,0.5008
+NE213A extended,154,fft_dct,0.416
+NE213A extended,155,fft_dct,0.42960003
+NE213A extended,156,fft_dct,0.51180005
+NE213A extended,157,fft_dct,0.6326
+NE213A extended,158,fft_dct,0.31660002
+NE213A extended,159,fft_dct,0.53339994
+NE213A extended,160,fft_dct,0.5126
+NE213A extended,161,fft_dct,0.73200005
+NE213A extended,162,fft_dct,0.7394
+NE213A extended,163,fft_dct,0.5014
+NE213A extended,164,fft_dct,0.5652
+NE213A extended,165,fft_dct,0.40180004
+NE213A extended,166,fft_dct,0.1722
+NE213A extended,167,fft_dct,0.21579999
+NE213A extended,168,fft_dct,0.15239996
+NE213A extended,169,fft_dct,0.31900004
+NE213A extended,170,fft_dct,0.40680003
+NE213A extended,171,fft_dct,0.532
+NE213A extended,172,fft_dct,0.56079996
+NE213A extended,173,fft_dct,0.5524
+NE213A extended,174,fft_dct,0.46180004
+NE213A extended,175,fft_dct,0.4032
+NE213A extended,176,fft_dct,0.4338
+NE213A extended,177,fft_dct,0.31579998
+NE213A extended,178,fft_dct,0.3248
+NE213A extended,179,fft_dct,0.3474
+NE213A extended,180,fft_dct,0.20700002
+NE213A extended,181,fft_dct,0.23940003
+NE213A extended,182,fft_dct,0.29040003
+NE213A extended,183,fft_dct,0.21179998
+NE213A extended,184,fft_dct,0.29979998
+NE213A extended,185,fft_dct,0.27900004
+NE213A extended,186,fft_dct,0.13660002
+NE213A extended,187,fft_dct,0.17559999
+NE213A extended,188,fft_dct,0.1486
+NE213A extended,189,fft_dct,0.29320002
+NE213A extended,190,fft_dct,0.448
+NE213A extended,191,fft_dct,0.33359998
+NE213A extended,192,fft_dct,0.5588
+NE213A extended,193,fft_dct,0.26780003
+NE213A extended,194,fft_dct,0.2062
+NE213A extended,195,fft_dct,0.25480002
+NE213A extended,196,fft_dct,0.22800002
+NE213A extended,197,fft_dct,0.12580001
+NE213A extended,198,charge_comparison,0.7356
+NE213A extended,199,charge_comparison,0.79840004
+NE213A extended,200,charge_comparison,0.79880005
+NE213A extended,201,charge_comparison,0.75740004
+NE213A extended,202,charge_comparison,0.7016
+NE213A extended,203,charge_comparison,0.5562
+NE213A extended,204,charge_comparison,0.7928
+NE213A extended,205,charge_comparison,0.8444
+NE213A extended,206,charge_comparison,0.8512
+NE213A extended,207,charge_comparison,0.8284
+NE213A extended,208,charge_comparison,0.805
+NE213A extended,209,charge_comparison,0.7772
+NE213A extended,210,charge_comparison,0.8452
+NE213A extended,211,charge_comparison,0.8844
+NE213A extended,212,charge_comparison,0.884
+NE213A extended,213,charge_comparison,0.8766
+NE213A extended,214,charge_comparison,0.86300004
+NE213A extended,215,charge_comparison,0.8528
+NE213A extended,216,charge_comparison,0.83779997
+NE213A extended,217,charge_comparison,0.8744
+NE213A extended,218,charge_comparison,0.8714
+NE213A extended,219,charge_comparison,0.8618
+NE213A extended,220,charge_comparison,0.8446
+NE213A extended,221,charge_comparison,0.8284

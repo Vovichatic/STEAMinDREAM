@@ -1,0 +1,91 @@
+{
+  "source": "export_caen.csv",
+  "rows": 4386,
+  "usable": 4230,
+  "amplitude_quantiles": [
+    299.0,
+    627.0,
+    1811.75,
+    3790.125,
+    13978.0
+  ],
+  "peak_quantiles": [
+    100.0,
+    102.0,
+    103.0,
+    104.0,
+    495.0
+  ],
+  "fixed_low_threshold": 621.5,
+  "local_low_threshold": 627.0,
+  "results": {
+    "all": {
+      "baseline_10_250": {
+        "n": 4230,
+        "fom": 0.9254150881284471,
+        "weights": [
+          0.2507730274046891,
+          0.7492269725953108
+        ],
+        "delta_bic_1_minus_2": 1743.1492509855643
+      },
+      "selected_10_150": {
+        "n": 4230,
+        "fom": 0.9005277736747026,
+        "weights": [
+          0.2695411292550676,
+          0.7304588707449324
+        ],
+        "delta_bic_1_minus_2": 1921.6007549978676
+      }
+    },
+    "fixed_low": {
+      "baseline_10_250": {
+        "n": 1050,
+        "fom": 0.5533400177368785,
+        "weights": [
+          0.29411119356851223,
+          0.7058888064314879
+        ],
+        "delta_bic_1_minus_2": 41.19882237571801
+      },
+      "selected_10_150": {
+        "n": 1050,
+        "fom": 0.667050177466436,
+        "weights": [
+          0.31302604662204925,
+          0.6869739533779509
+        ],
+        "delta_bic_1_minus_2": 99.81290397538078
+      }
+    },
+    "local_low_quartile": {
+      "baseline_10_250": {
+        "n": 1059,
+        "fom": 0.5554417091766626,
+        "weights": [
+          0.29779031244079684,
+          0.7022096875592031
+        ],
+        "delta_bic_1_minus_2": 42.924914391397124
+      },
+      "selected_10_150": {
+        "n": 1059,
+        "fom": 0.6681667256316006,
+        "weights": [
+          0.3154711857892344,
+          0.6845288142107656
+        ],
+        "delta_bic_1_minus_2": 102.5099314839199
+      }
+    }
+  },
+  "fixed_low_paired_bootstrap_delta_fom": {
+    "replicates": 200,
+    "percentile_95_interval": [
+      0.010684850837628131,
+      0.15924698534487405
+    ]
+  },
+  "limitations": "Run provenance and particle labels are unverified; FOM fits separate two-Gaussian models and is not classification accuracy."
+}

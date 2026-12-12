@@ -1,0 +1,12 @@
+{
+  "description": "CNN imitates PSD GMM labels fitted on train; these are not verified physical labels",
+  "device": "cpu",
+  "best_epoch": 39,
+  "epochs_run": 54,
+  "low_threshold": 621.5,
+  "test_n": 482,
+  "test_low_n": 132,
+  "test_agreement": 0.9564315352697096,
+  "test_low_agreement": 0.8560606060606061,
+  "test_low_pseudolabel_macro_f1": 0.8437869822485207
+}

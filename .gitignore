@@ -7,4 +7,9 @@ venv/
 .pytest_cache/
 .mypy_cache/
 *.log
+data/external/*/raw/
+/export_full2.csv
+/experiments/results/decision*.csv
+/experiments/results/submission_export_full2*.csv
+/experiments/results/local/
 

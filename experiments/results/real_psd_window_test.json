@@ -1,0 +1,87 @@
+{
+  "threshold_train_q25": 621.5,
+  "train_n": 962,
+  "validation_n": 482,
+  "test_n": 482,
+  "baseline": {
+    "offset": 10,
+    "end": 250,
+    "train_low": {
+      "fom": 1.0283254809221292,
+      "weights": [
+        0.5309070487300439,
+        0.46909295126995604
+      ],
+      "delta_bic_1_minus_2": 126.51269431459889,
+      "n": 241
+    },
+    "validation_low": {
+      "fom": 1.08164321814369,
+      "weights": [
+        0.5647577516725101,
+        0.4352422483274899
+      ],
+      "delta_bic_1_minus_2": 65.70157005127487,
+      "n": 118
+    },
+    "test_low": {
+      "fom": 0.9377928213138845,
+      "weights": [
+        0.5799945300282313,
+        0.42000546997176874
+      ],
+      "delta_bic_1_minus_2": 56.340540012558904,
+      "n": 132
+    },
+    "test_all": {
+      "fom": 0.8277396607616861,
+      "weights": [
+        0.4104089598845919,
+        0.5895910401154081
+      ],
+      "delta_bic_1_minus_2": 140.22782066729644,
+      "n": 482
+    }
+  },
+  "selected": {
+    "offset": 10,
+    "end": 150,
+    "train_low": {
+      "fom": 1.1337828395857896,
+      "weights": [
+        0.5470430366090397,
+        0.4529569633909603
+      ],
+      "delta_bic_1_minus_2": 160.23539147168879,
+      "n": 241
+    },
+    "validation_low": {
+      "fom": 1.1975331389546022,
+      "weights": [
+        0.5747983460919303,
+        0.42520165390806974
+      ],
+      "delta_bic_1_minus_2": 84.08117876704048,
+      "n": 118
+    },
+    "test_low": {
+      "fom": 1.0367288656060814,
+      "weights": [
+        0.5968468467656906,
+        0.4031531532343095
+      ],
+      "delta_bic_1_minus_2": 73.58659110494406,
+      "n": 132
+    },
+    "test_all": {
+      "fom": 0.977262543918672,
+      "weights": [
+        0.4716264921441346,
+        0.5283735078558653
+      ],
+      "delta_bic_1_minus_2": 235.5456776319005,
+      "n": 482
+    }
+  },
+  "warning": "Separate Gaussian mixtures are fitted for each subset; FOM can be misleading if two components do not correspond to physical particle populations. No ground-truth labels."
+}

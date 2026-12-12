@@ -1,0 +1,34 @@
+{
+  "source": "DataR_CH1_run136_6.csv",
+  "valid": 1926,
+  "saturated_excluded": 74,
+  "fom_global_gmm": 0.8756042480653011,
+  "means": [
+    0.15288190377350275,
+    0.35785873973002996
+  ],
+  "std": [
+    0.04148722217832949,
+    0.057917270607311895
+  ],
+  "low_amplitude_q25": 607.875,
+  "global": {
+    "n": 1926,
+    "median_amplitude": 1310.25,
+    "uncertain_posterior_below_0_8_fraction": 0.04776739356178609,
+    "class_counts": [
+      863,
+      1063
+    ]
+  },
+  "low_amplitude": {
+    "n": 482,
+    "median_amplitude": 439.75,
+    "uncertain_posterior_below_0_8_fraction": 0.16597510373443983,
+    "class_counts": [
+      159,
+      323
+    ]
+  },
+  "caution": "GMM posterior and FOM describe this fitted mixture, not measured classification accuracy; no independent particle labels."
+}

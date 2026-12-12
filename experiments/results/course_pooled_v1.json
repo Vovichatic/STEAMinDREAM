@@ -1,0 +1,161 @@
+{
+  "finished": true,
+  "sources": [
+    {
+      "file": "\u041d\u0435\u0434\u0435\u043b\u044f 8_\u041d\u0421_\u041d\u0435\u0438\u0306\u0442\u0440\u043e\u043d\u044b_\u0414\u0430\u043d\u043d\u044b\u0435 \u0434\u043b\u044f \u0414\u0417.csv",
+      "sha256": "421dac3471fbbee45954cd34db10969dd1bcc5ac09fe2e7748eb95c660a9ff2c"
+    },
+    {
+      "file": "\u041d\u0435\u0434\u0435\u043b\u044f 9_\u041d\u0421_\u041d\u0435\u0438\u0306\u0442\u0440\u043e\u043d\u044b_\u0414\u0430\u043d\u043d\u044b\u0435 \u0434\u043b\u044f \u0414\u0417.csv",
+      "sha256": "45d6e34a00c929791edf11184f18db68a2f73454f95e47b2f38e42154e49633d"
+    },
+    {
+      "file": "DataR_CH1_run136_6.csv",
+      "sha256": "8af4dd2bddd4175ed2f1a78b6b8f78efecf0f6016068ec907f3d8d5a011439f2"
+    }
+  ],
+  "external_sha256": "f8531d019fc343ad9a930478c895b1c7063cd466bd898fb3b71f3d2c5270f562",
+  "external_training_splits": [
+    0,
+    1
+  ],
+  "excluded_course_duplicates": 0,
+  "training": {
+    "course_only": {
+      "course_datar": {
+        "events": 2339,
+        "neutron_events": 1176,
+        "weight_fraction": 1.0
+      }
+    },
+    "course_plus_external": {
+      "course_datar": {
+        "events": 2339,
+        "neutron_events": 1176,
+        "weight_fraction": 0.29513509460770254
+      },
+      "ne213a": {
+        "events": 15375,
+        "neutron_events": 10103,
+        "weight_fraction": 0.29433688520841655
+      },
+      "maedgen": {
+        "events": 2638,
+        "neutron_events": 1319,
+        "weight_fraction": 0.29649863574397306
+      },
+      "clyc": {
+        "events": 28568,
+        "neutron_events": 20494,
+        "weight_fraction": 0.11402938443990794
+      }
+    }
+  },
+  "features": 222,
+  "model": "poolbin:lgb23:shape_fft",
+  "test": {
+    "course_only": {
+      "low_cut": 624.25,
+      "units": "ADC amplitude",
+      "all": {
+        "n": 720,
+        "neutrons": 352,
+        "gammas": 368,
+        "auc": 0.9959470726284585,
+        "ap": 0.9945960708025245,
+        "fpr95": 0.016304347826086956,
+        "threshold": 0.9772549108946583,
+        "tp": 340,
+        "fp": 7,
+        "tpr": 0.9659090909090909,
+        "fpr": 0.019021739130434784,
+        "accuracy": 0.9736111111111111,
+        "precision": 0.9798270893371758,
+        "f1": 0.9728183118741058
+      },
+      "low": {
+        "n": 173,
+        "neutrons": 63,
+        "gammas": 110,
+        "auc": 0.978932178932179,
+        "ap": 0.941357129145733,
+        "fpr95": 0.05454545454545454,
+        "threshold": 0.93956060226836,
+        "tp": 59,
+        "fp": 5,
+        "tpr": 0.9365079365079365,
+        "fpr": 0.045454545454545456,
+        "accuracy": 0.9479768786127167,
+        "precision": 0.921875,
+        "f1": 0.9291338582677166
+      },
+      "lowest10": {
+        "n": 45,
+        "neutrons": 18,
+        "gammas": 27,
+        "auc": 0.9835390946502058,
+        "ap": 0.9706743159852036,
+        "fpr95": 0.037037037037037035
+      }
+    },
+    "course_plus_external": {
+      "low_cut": 624.25,
+      "units": "ADC amplitude",
+      "all": {
+        "n": 720,
+        "neutrons": 352,
+        "gammas": 368,
+        "auc": 0.992781929347826,
+        "ap": 0.9890679175779901,
+        "fpr95": 0.021739130434782608,
+        "threshold": 0.9806991676747533,
+        "tp": 337,
+        "fp": 8,
+        "tpr": 0.9573863636363636,
+        "fpr": 0.021739130434782608,
+        "accuracy": 0.9680555555555556,
+        "precision": 0.9768115942028985,
+        "f1": 0.9670014347202296
+      },
+      "low": {
+        "n": 173,
+        "neutrons": 63,
+        "gammas": 110,
+        "auc": 0.9753246753246753,
+        "ap": 0.9317072462652678,
+        "fpr95": 0.05454545454545454,
+        "threshold": 0.9461719388873746,
+        "tp": 57,
+        "fp": 5,
+        "tpr": 0.9047619047619048,
+        "fpr": 0.045454545454545456,
+        "accuracy": 0.9364161849710982,
+        "precision": 0.9193548387096774,
+        "f1": 0.912
+      },
+      "lowest10": {
+        "n": 45,
+        "neutrons": 18,
+        "gammas": 27,
+        "auc": 0.9917695473251029,
+        "ap": 0.9872494075602952,
+        "fpr95": 0.037037037037037035
+      }
+    }
+  },
+  "weak_operating_difference_event_bootstrap": {
+    "course_plus_external_vs_course_only": {
+      "fpr": [
+        0.0,
+        0.0
+      ],
+      "tpr": [
+        -0.09523809523809523,
+        0.031746031746031744
+      ]
+    }
+  },
+  "test_event_sha256": "a482c48a151b9a0405440abd923cf837577462c20eedc81e7ab4a5043ce2f992",
+  "weak_test_event_sha256": "3bd0ce190269573567bb3d00fe6fb48e100281c8a8299beb65971b93dee23761",
+  "calibration_event_sha256": "09ee58a198a6b5b659206f175b2e8ac740fc235780006893e768d061642531d1"
+}
