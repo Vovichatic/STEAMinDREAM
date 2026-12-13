@@ -8,10 +8,9 @@ import pandas as pd
 from threadpoolctl import threadpool_limits
 
 from competition_refine import amplitude_and_scope, match_caen, read_sources
-from competition_submission import ROOT, features, model_for, predict, sha256, write_json
+from competition_submission import DATA, SUBMISSIONS, features, model_for, predict, sha256, write_json
 
 
-RESULTS = ROOT / 'experiments/results'
 SEEDS = (42, 137, 271)
 METHODS = ('v3', 'mean', 'mean_weak', 'caen_weighted', 'blend')
 LOW_AMPLITUDE = 900
@@ -184,9 +183,9 @@ def run(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--data', type=Path, default=ROOT / 'export_full2.csv')
-    parser.add_argument('--anchor', type=Path, default=RESULTS / 'submission_export_full2_v2.csv')
-    parser.add_argument('--prior', type=Path, default=RESULTS / 'submission_export_full2_v3.csv')
-    parser.add_argument('--out', type=Path, default=RESULTS / 'submission_export_full2_v4.csv')
+    parser.add_argument('--data', type=Path, default=DATA)
+    parser.add_argument('--anchor', type=Path, default=SUBMISSIONS / 'submission_export_full2_v2.csv')
+    parser.add_argument('--prior', type=Path, default=SUBMISSIONS / 'submission_export_full2_v3.csv')
+    parser.add_argument('--out', type=Path, default=SUBMISSIONS / 'submission_export_full2_v4.csv')
     parser.add_argument('--threads', type=int, default=4)
     run(parser.parse_args())

@@ -7,8 +7,9 @@ import numpy as np
 import pandas as pd
 
 
-SOURCE = Path("data_4W_sem.csv")
-OUTPUT = Path("signal_analysis")
+ROOT = Path(__file__).resolve().parent
+SOURCE = ROOT / "data/coursework/data_4W_sem.csv"
+OUTPUT = ROOT / "solutions/signal_analysis"
 BASELINE_BINS = 80
 SIMILARITY_TOLERANCE = 0.005
 OUTLIER_THRESHOLD_MAD = 5.0

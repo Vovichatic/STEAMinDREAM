@@ -11,7 +11,7 @@ import pandas as pd
 from sklearn.mixture import GaussianMixture
 
 root = Path(__file__).resolve().parents[1]
-source = root / 'export_caen.csv'
+source = root / 'data/measured/export_caen.csv'
 out = root / 'experiments/results'
 out.mkdir(parents=True, exist_ok=True)
 raw = pd.read_csv(source)

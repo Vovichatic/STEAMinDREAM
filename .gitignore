@@ -8,8 +8,6 @@ venv/
 .mypy_cache/
 *.log
 data/external/*/raw/
-/export_full2.csv
-/experiments/results/decision*.csv
-/experiments/results/submission_export_full2*.csv
-/experiments/results/local/
+/data/measured/export_full2.csv
+/solutions/competition/
 

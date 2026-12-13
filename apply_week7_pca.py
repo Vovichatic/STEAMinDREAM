@@ -7,11 +7,14 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 
-INPUT = next(Path.cwd().glob("*Данные.csv"))
+ROOT = Path(__file__).resolve().parent
 PREFIX = "Неделя 7_НС_Нейтроны"
+INPUT = ROOT / "data/coursework" / f"{PREFIX}_Данные.csv"
+OUTPUT = ROOT / "solutions/pca"
 
 
 def main() -> None:
+    OUTPUT.mkdir(parents=True, exist_ok=True)
     # Rows are observations and columns are signal samples.  The explicit
     # transpose matches C = cov(X^T) from the seminar material.
     x = np.loadtxt(INPUT, delimiter=",", dtype=np.float64)
@@ -29,13 +32,13 @@ def main() -> None:
     cumulative_explained_variance = np.cumsum(explained_variance_ratio)
 
     np.savetxt(
-        f"{PREFIX}_C.csv",
+        OUTPUT / f"{PREFIX}_C.csv",
         c,
         delimiter=",",
         fmt="%.17g",
     )
     np.savetxt(
-        f"{PREFIX}_Собственные_значения.csv",
+        OUTPUT / f"{PREFIX}_Собственные_значения.csv",
         np.column_stack(
             (
                 np.arange(1, eigenvalues.size + 1),
@@ -50,7 +53,7 @@ def main() -> None:
         fmt=["%d", "%.17g", "%.17g", "%.17g"],
     )
     np.savetxt(
-        f"{PREFIX}_Собственные_векторы.csv",
+        OUTPUT / f"{PREFIX}_Собственные_векторы.csv",
         eigenvectors,
         delimiter=",",
         fmt="%.17g",
@@ -91,7 +94,7 @@ def main() -> None:
     axes[1].grid(alpha=0.3)
 
     fig.tight_layout()
-    fig.savefig(f"{PREFIX}_PCA_графики.png", dpi=180, bbox_inches="tight")
+    fig.savefig(OUTPUT / f"{PREFIX}_PCA_графики.png", dpi=180, bbox_inches="tight")
     plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(14, 6))
@@ -103,7 +106,7 @@ def main() -> None:
     ax.grid(alpha=0.3)
     ax.legend()
     fig.tight_layout()
-    fig.savefig(f"{PREFIX}_PCA_собственные_векторы.png", dpi=180, bbox_inches="tight")
+    fig.savefig(OUTPUT / f"{PREFIX}_PCA_собственные_векторы.png", dpi=180, bbox_inches="tight")
     plt.close(fig)
 
     fig = plt.figure(figsize=(10, 8))
@@ -123,7 +126,7 @@ def main() -> None:
     ax.set_title("3D-проекция сигналов на первые три главные компоненты")
     fig.colorbar(points, ax=ax, label="Значение PC1", shrink=0.7)
     fig.tight_layout()
-    fig.savefig(f"{PREFIX}_PCA_3D_проекция.png", dpi=180, bbox_inches="tight")
+    fig.savefig(OUTPUT / f"{PREFIX}_PCA_3D_проекция.png", dpi=180, bbox_inches="tight")
     plt.close(fig)
 
     print(f"X shape: {x.shape}")

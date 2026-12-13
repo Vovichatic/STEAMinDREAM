@@ -15,11 +15,11 @@ from sklearn.preprocessing import StandardScaler
 from threadpoolctl import threadpool_limits
 
 from competition_external import (
-    DATA, OUT, SEED, V3, common, compare, evaluation_matrix, external_data,
+    DATA, SEED, V3, common, compare, evaluation_matrix, external_data,
     profile_boxes, rank, test_data, v3_models,
 )
 from competition_refine import match_caen, read_sources
-from competition_submission import features, predict, sha256, write_json
+from competition_submission import SUBMISSIONS, features, predict, sha256, write_json
 from competition_external import classifier
 
 
@@ -213,6 +213,6 @@ def run(args):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--threads',type=int,default=5)
-    parser.add_argument('--out',type=Path,default=OUT/'submission_export_full2_v5.csv')
+    parser.add_argument('--out',type=Path,default=SUBMISSIONS/'submission_export_full2_v5.csv')
     parser.add_argument('--alias',default='decision5.csv')
     run(parser.parse_args())

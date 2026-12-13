@@ -13,12 +13,13 @@ from sklearn.preprocessing import StandardScaler
 from threadpoolctl import threadpool_limits
 
 from competition_submission import (
-    ROOT, features, load_training, model_for, predict, sha256, write_json,
+    COURSEWORK, DATA, ROOT, SUBMISSIONS, features, load_training, model_for, predict,
+    sha256, write_json,
 )
 from psd_pooled_data import pulse_keys
 
 
-BASE = ROOT / 'experiments/results/submission_export_full2_v2.csv'
+BASE = SUBMISSIONS / 'submission_export_full2_v2.csv'
 REFERENCE = ROOT / 'data/measured/DataR_CH1_run136_6.csv'
 COMPACT_MODELS = ('compact', 'compact_noise', 'boosted_noise')
 FULL_MODELS = ('full_noise', 'full_caen')
@@ -186,7 +187,7 @@ def evaluate(models, eval_waves, labels, threads):
 
 
 def read_sources():
-    paths = sorted(ROOT.glob('Неделя *Данные для ДЗ.csv'))
+    paths = sorted(COURSEWORK.glob('Неделя *Данные для ДЗ.csv'))
     waves, labels, keys, _ = load_training(paths)
     groups = []
     for path in paths:
@@ -311,9 +312,9 @@ def run(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--data', type=Path, default=ROOT / 'export_full2.csv')
+    parser.add_argument('--data', type=Path, default=DATA)
     parser.add_argument('--baseline', type=Path, default=BASE)
-    parser.add_argument('--out', type=Path, default=ROOT / 'experiments/results/submission_export_full2_v3.csv')
+    parser.add_argument('--out', type=Path, default=SUBMISSIONS / 'submission_export_full2_v3.csv')
     parser.add_argument('--threads', type=int, default=4)
     parser.add_argument('--family', choices=('full', 'compact'), default='full')
     parser.add_argument('--report', type=Path)

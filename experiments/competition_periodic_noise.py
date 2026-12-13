@@ -8,13 +8,13 @@ import pandas as pd
 from scipy.ndimage import gaussian_filter1d
 from threadpoolctl import threadpool_limits
 
-from competition_external import DATA, OUT, evaluation_matrix, external_data, test_data
+from competition_external import evaluation_matrix, external_data, test_data
 from competition_maedgen import adapted_models, auxiliary
 from competition_refine import match_caen, read_sources
-from competition_submission import features, model_for, predict, sha256, write_json
+from competition_submission import DATA, SUBMISSIONS, features, model_for, predict, sha256, write_json
 
 
-V5 = OUT / 'decision5.csv'
+V5 = SUBMISSIONS / 'decision5.csv'
 SIDEBANDS = np.r_[0:81, 224:496]
 FREQUENCIES = (.146, .0607, .0934, .4784, .1781, .0490)
 AUGMENTATION_SEEDS = (51, 151, 251)
@@ -200,8 +200,8 @@ def run(out, alias, threads):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--out', type=Path, default=OUT / 'submission_export_full2_v6.csv')
-    parser.add_argument('--alias', type=Path, default=OUT / 'decision6.csv')
+    parser.add_argument('--out', type=Path, default=SUBMISSIONS / 'submission_export_full2_v6.csv')
+    parser.add_argument('--alias', type=Path, default=SUBMISSIONS / 'decision6.csv')
     parser.add_argument('--threads', type=int, default=4)
     args = parser.parse_args()
     with threadpool_limits(limits=args.threads):

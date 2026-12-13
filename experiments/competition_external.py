@@ -13,14 +13,13 @@ from sklearn.neighbors import NearestNeighbors
 from threadpoolctl import threadpool_limits
 
 from competition_refine import amplitude_and_scope, match_caen, read_sources
-from competition_submission import ROOT, features, model_for, predict, sha256, write_json
+from competition_submission import DATA, ROOT, SUBMISSIONS, features, model_for, predict, sha256, write_json
 from psd_pooled_data import representations
 
 
 OUT = ROOT / 'experiments/results'
-DATA = ROOT / 'export_full2.csv'
-V2 = OUT / 'submission_export_full2_v2.csv'
-V3 = OUT / 'submission_export_full2_v3.csv'
+V2 = SUBMISSIONS / 'submission_export_full2_v2.csv'
+V3 = SUBMISSIONS / 'submission_export_full2_v3.csv'
 CACHE = ROOT / 'data/external/pooled/raw/features_v1.npz'
 PREFIX = OUT / 'competition_external'
 SEED = 42

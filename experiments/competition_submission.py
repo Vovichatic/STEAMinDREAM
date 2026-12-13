@@ -21,6 +21,9 @@ from psd_pooled_data import pulse_keys, representations
 
 
 ROOT = Path(__file__).resolve().parents[1]
+COURSEWORK = ROOT / 'data/coursework'
+DATA = ROOT / 'data/measured/export_full2.csv'
+SUBMISSIONS = ROOT / 'solutions/competition'
 CLASS_NAMES = {1: 'Гамма-квант', 2: 'Нейтрон', 3: 'Выброс', 4: 'Шум'}
 TARGETS = np.array([-1, 0, 1])
 GEOMETRY = (80, 90, 116, -1, 1, 1.)
@@ -136,7 +139,7 @@ def main(args):
     if args.out.exists() or report_path.exists():
         raise FileExistsError('Choose a new output name to preserve existing submissions')
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    sources = args.course or sorted(ROOT.glob('Неделя *Данные для ДЗ.csv'))
+    sources = args.course or sorted(COURSEWORK.glob('Неделя *Данные для ДЗ.csv'))
     raw, labels, keys, provenance = load_training(sources)
     test = pd.read_csv(args.data)
     expected_columns = ['id', 'BOARD', 'CHANNEL', 'TIMETAG', 'ENERGY', 'ENERGYSHORT', 'FLAGS']
@@ -242,9 +245,9 @@ def main(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--data', type=Path, default=ROOT / 'export_full2.csv')
+    parser.add_argument('--data', type=Path, default=DATA)
     parser.add_argument('--course', type=Path, nargs='+')
-    parser.add_argument('--out', type=Path, default=ROOT / 'experiments/results/submission_export_full2.csv')
+    parser.add_argument('--out', type=Path, default=SUBMISSIONS / 'submission_export_full2.csv')
     parser.add_argument('--folds', type=int, default=5)
     parser.add_argument('--threads', type=int, default=4)
     arguments = parser.parse_args()

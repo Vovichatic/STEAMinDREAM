@@ -158,7 +158,7 @@ v5 строилась от v3. Из Maedgen брались только внеш
 
 В свежих синих, зелёных и красных CSV **2 459** уникальных положительных импульсов по **625 отсчётов**. У предыдущей цветовой серии такая же структура и 2 687 импульсов. Медианные амплитуды по цветам изменились максимум на 1,7%, ширины на полувысоте — на 3,1%. В свежей серии **534 импульса (21,7%)** дали оценку шума выше 5 единиц CSV, в предыдущей таких было 0. Для этой проверки шум определялся как стандартное отклонение соседних разностей в участке `400:625`, делённое на `√2`.
 
-Свежие цветовые CSV пока дают проверку формы и шума, а качество классификации частиц на них остаётся открытым. В этих файлах отсутствуют отдельный столбец меток частиц и параметры дискретизации. После сглаживания по пяти точкам медианные пики синей, зелёной и красной серии лежат на индексах **50, 45 и 40**. Поэтому первые 80 точек захватывают сам импульс, а разворот полярности из CAEN меняет знак полезного сигнала. Для оценки переноса нужен известный шаг дискретизации, заново определённое предымпульсное окно, проверка физического смысла цветовых серий и подтверждённые классы. Сравнение стоит проводить по целым сериям с отдельной оценкой шумных событий. [Синяя серия](../../blue_300_sec_2026_12_03_18_14_07.csv) · [Зелёная серия](../../green_300_sec_2026_12_03_18_20_21.csv) · [Красная серия](../../red_300_sec_2026_12_03_18_26_04.csv)
+Свежие цветовые CSV пока дают проверку формы и шума, а качество классификации частиц на них остаётся открытым. В этих файлах отсутствуют отдельный столбец меток частиц и параметры дискретизации. После сглаживания по пяти точкам медианные пики синей, зелёной и красной серии лежат на индексах **50, 45 и 40**. Поэтому первые 80 точек захватывают сам импульс, а разворот полярности из CAEN меняет знак полезного сигнала. Для оценки переноса нужен известный шаг дискретизации, заново определённое предымпульсное окно, проверка физического смысла цветовых серий и подтверждённые классы. Сравнение стоит проводить по целым сериям с отдельной оценкой шумных событий. [Синяя серия](../../data/measured/colors/blue_300_sec_2026_12_03_18_14_07.csv) · [Зелёная серия](../../data/measured/colors/green_300_sec_2026_12_03_18_20_21.csv) · [Красная серия](../../data/measured/colors/red_300_sec_2026_12_03_18_26_04.csv)
 
 ## Периодический шум и насыщение в v6
 
@@ -179,41 +179,35 @@ v5 строилась от v3. Из Maedgen брались только внеш
 
 У всех шести версий проверена последовательность исходных `id`. Локальные копии `decision*.csv` побайтово совпадают с соответствующими `submission_export_full2*.csv`. Исходный конкурсный экспорт, конкурсные предсказания и внешний кэш хранятся локально. Контрольная сумма экспорта зафиксирована в отчёте v6. [Отчёт v6](../../experiments/results/submission_export_full2_v6.json)
 
-Перед полным запуском поместите полученный на площадке `export_full2.csv` в корень проекта. Установите зависимости и подготовьте `data/external/pooled/raw/features_v1.npz`. Команды ниже запускаются из корня в PowerShell. Они предполагают, что конкурсные CSV ещё отсутствуют. Новые отчёты сохраняются в `experiments/results/local/`. [Зависимости](../../requirements.txt) · [Подготовка внешнего кэша](pooled.md#запуск)
+Перед полным запуском поместите полученный на площадке файл в `data/measured/export_full2.csv`. Установите зависимости и подготовьте `data/external/pooled/raw/features_v1.npz`. Команды ниже запускаются из корня в PowerShell. Они предполагают, что конкурсные CSV ещё отсутствуют. Новые предсказания и отчёты сохраняются локально в `solutions/competition/`. [Зависимости](../../requirements.txt) · [Подготовка внешнего кэша](pooled.md#запуск)
 
 ```powershell
 $py = '.\.venv\Scripts\python.exe'
-$results = 'experiments/results'
-$run = "$results/local"
-New-Item -ItemType Directory -Force -Path $run | Out-Null
+$results = 'solutions/competition'
 
-& $py experiments/competition_submission.py --out "$run/submission_export_full2.csv"
+& $py experiments/competition_submission.py
 
 @'
 import pandas as pd
 
-source = pd.read_csv("export_full2.csv")
-result = pd.read_csv("experiments/results/local/submission_export_full2.csv")
+source = pd.read_csv("data/measured/export_full2.csv")
+result = pd.read_csv("solutions/competition/submission_export_full2.csv")
 if not result.id.equals(source.id):
     raise ValueError("Competition and prediction IDs must match in order")
 result.loc[source.iloc[:, 7:].duplicated(keep=False), "target"] = -1
-result.to_csv("experiments/results/submission_export_full2_v2.csv", index=False, mode="x")
+result.to_csv("solutions/competition/submission_export_full2_v2.csv", index=False, mode="x")
 '@ | & $py -
 
-& $py experiments/competition_refine.py --family full --out "$run/submission_export_full2_v3.csv"
-Copy-Item -LiteralPath "$run/submission_export_full2_v3.csv" -Destination "$results/submission_export_full2_v3.csv"
-
-& $py experiments/competition_maedgen.py --out "$run/submission_export_full2_v5.csv"
-Copy-Item -LiteralPath "$run/decision5.csv" -Destination "$results/decision5.csv"
-
-& $py experiments/competition_periodic_noise.py --out "$run/submission_export_full2_v6.csv" --alias "$run/decision6.csv"
-Get-FileHash "$run/submission_export_full2_v6.csv", "$run/decision6.csv"
+& $py experiments/competition_refine.py --family full
+& $py experiments/competition_maedgen.py
+& $py experiments/competition_periodic_noise.py
+Get-FileHash "$results/submission_export_full2_v6.csv", "$results/decision6.csv"
 ```
 
-Если v2, v3 и `decision5.csv` уже лежат непосредственно в `experiments/results/`, для v6 достаточно последнего запуска с двумя новыми выходными именами. Для повторения v4 укажите сохранённые v2 и v3 через `--anchor` и `--prior`.
+Если v2, v3 и `decision5.csv` уже лежат в `solutions/competition/`, v6 можно запустить отдельно. Для контрольного повторения существующего v6 укажите свободные имена через `--out` и `--alias`. Скрипт v4 использует сохранённые v2 и v3 из той же папки.
 
 ```powershell
-& $py experiments/competition_ensemble.py --anchor "$results/submission_export_full2_v2.csv" --prior "$results/submission_export_full2_v3.csv" --out "$run/submission_export_full2_v4.csv"
+& $py experiments/competition_ensemble.py --out "$results/recheck_v4.csv"
 ```
 
 Контрольный запуск 4 декабря 2026 года воспроизвёл v3, v4 и v5. SHA‑256 каждого нового CSV совпал с соответствующим `decision*.csv`. В контрольном запуске использовались Python 3.14.3, LightGBM 4.7.0, NumPy 2.5.3, pandas 3.0.6, SciPy 1.18.1 и scikit-learn 1.9.1.
